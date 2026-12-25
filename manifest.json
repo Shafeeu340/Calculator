@@ -1,0 +1,25 @@
+{
+  "name": "Geometric Deduction Calculator",
+  "short_name": "GeoCalc",
+  "description": "Calculate successive geometric deductions (1 → 2.5 → 6.25…) from a large balance until remaining is insufficient.",
+  "start_url": "./geometric-deduction-calculator.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
