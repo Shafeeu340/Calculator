@@ -242,12 +242,10 @@
 
 <script>
 function formatNumber(num) {
-  if (num === 0) return '0';
-  // Show up to 8 decimal places but trim trailing zeros for cleanliness
-  const fixed = num.toFixed(8);
-  return parseFloat(fixed).toLocaleString(undefined, {
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 8
+  if (num === 0) return '0.00';
+  return num.toLocaleString(undefined, {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
   });
 }
 
